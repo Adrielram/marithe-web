@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marithe: masajes terapéuticos en Necochea</title>
+<meta name="description" content="María Teresa Gopar atiende hace 20 años en su gabinete de Av. 74, Necochea, con masaje de cuerpo completo basado en medicina china. Turnos por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marithe: masajes terapéuticos en Necochea">
+<meta property="og:description" content="Masaje de cuerpo completo basado en medicina china, en su gabinete de Av. 74.">
+<meta property="og:image" content="https://marithe.com.ar/fotos/gabinete.jpg">
+<meta property="og:url" content="https://marithe.com.ar/">
+<link rel="canonical" href="https://marithe.com.ar/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#fbfaf7; --wall-2:#f3efe7; --ink:#231c16; --muted:#6b6259; --line:#231c1622; --wood:#5a3a22;
+  /* her chakra tiles, top to bottom as they hang on the wall */
+  --c1:#c24a7a; --c2:#5a4aa0; --c3:#2f7fc0; --c4:#3f9a5a; --c5:#e2b52c; --c6:#e07a2e; --c7:#c8402c;
+  --gut:80px; --max:1280px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--wall);color:var(--ink);font:400 17px/1.55 "Familjen Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(34px,4.2vw,56px);line-height:1}
+h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
+.muted{color:var(--muted)}
+section{padding:120px 0}
+.sub{font-size:19px;color:var(--muted);margin-top:18px;max-width:54ch}
+.head{margin-bottom:56px}
+
+/* the column of tiles, as on her wall */
+.tiles{display:flex;flex-direction:column;gap:4px}
+.tiles i{width:20px;height:20px;border-radius:3px;background:var(--c)}
+.tiles i:nth-child(1){--c:var(--c1)}.tiles i:nth-child(2){--c:var(--c2)}.tiles i:nth-child(3){--c:var(--c3)}.tiles i:nth-child(4){--c:var(--c4)}.tiles i:nth-child(5){--c:var(--c5)}.tiles i:nth-child(6){--c:var(--c6)}.tiles i:nth-child(7){--c:var(--c7)}
+.tiles--sm{gap:2px}.tiles--sm i{width:8px;height:8px;border-radius:2px}
+.tiles--row{flex-direction:row}
+
+/* buttons */
+.wa{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--wall);padding:15px 24px;border-radius:999px;font-weight:500;font-size:16px;line-height:1.2;text-decoration:none;transition:transform .2s,background .2s}
+.wa:hover{background:#000;transform:translateY(-2px)}
+.wa:active{transform:translateY(0)}
+.wa svg{width:18px;height:18px;flex:none}
+.link{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.link:hover{text-decoration-thickness:2px}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:20;background:var(--wall);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:22px;letter-spacing:-.01em;text-decoration:none}
+.nav ul{display:flex;gap:32px;list-style:none;margin:0;padding:0;font-size:16px}
+.nav ul a{text-decoration:none}.nav ul a:hover{text-decoration:underline;text-underline-offset:6px}
+.nav .wa{padding:12px 20px}
+
+/* HERO: the words on the white wall, the room beside them */
+.hero{padding:0;display:grid;grid-template-columns:var(--gut) minmax(0,1fr) minmax(0,54%);min-height:calc(100svh - 77px);max-height:900px}
+.rail{display:flex;justify-content:center;padding-top:56px}
+.rail .tiles i{width:22px;height:22px}
+.words{padding:56px 56px 56px 0;display:flex;flex-direction:column}
+h1{font-size:clamp(44px,5.4vw,78px);line-height:.98;letter-spacing:-.035em}
+.hello{font-size:21px;line-height:1.45;margin:28px 0 32px;max-width:30ch}
+.facts{margin-top:auto;padding-top:40px;display:flex;flex-wrap:wrap;gap:20px 36px;font-size:15px;color:var(--muted)}
+.facts b{display:block;font-weight:500;color:var(--ink);font-size:20px;margin-bottom:2px}
+.room{position:relative;min-height:560px}
+.room>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.walkin{position:absolute;left:-96px;bottom:48px;width:200px;border:6px solid var(--wall);border-radius:18px;overflow:hidden;background:#000;box-shadow:0 12px 30px -16px #0006}
+/* base */
+.walkin video{width:100%;aspect-ratio:478/850;object-fit:cover;cursor:pointer}
+.walkin button{
+  position:absolute;left:10px;bottom:10px;border:0;
+  background:var(--wall);color:var(--ink);
+  font:500 13px/1 "Familjen Grotesk",sans-serif;
+  padding:8px 12px;border-radius:99px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+}
+
+/* tablet */
+@media (max-width:1100px){
+  .walkin{left:16px;bottom:16px;width:176px}
+}
+
+/* phone */
+@media (max-width:640px){
+  .walkin{width:112px;border-width:4px;border-radius:14px}
+  .walkin button{
+    left:8px;bottom:8px;width:32px;height:32px;
+    padding:0;justify-content:center;font-size:11px;
+  }
+  .walkin button [data-txt]{display:none}
+}
+/* EL MASAJE: grouped by role, scales to any number of techniques */
+.masaje .intro{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;align-items:start}
+.what{font-size:25px;line-height:1.35;letter-spacing:-.015em}
+.groups{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.group{border-top:2px solid var(--ink);padding-top:20px}
+.group h3{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.group h3:before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c);flex:none}
+.group ul{list-style:none;margin:0;padding:0}
+.group li{padding:16px 0;border-bottom:1px solid var(--line)}
+.group li:last-child{border-bottom:0}
+.group b{display:block;font-weight:500;font-size:20px;margin-bottom:3px}
+.group span{display:block;color:var(--muted)}
+
+/* LA SESIÓN: a strip of the hour, step by step */
+.sesion{background:var(--wall-2)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:2px solid var(--ink)}
+.steps li{padding:22px 20px 0 0;position:relative}
+.steps li:before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:3px;background:var(--c)}
+.steps .n{display:block;font-size:14px;color:var(--muted);margin-bottom:10px}
+.steps h3{margin-bottom:8px}
+.steps p{font-size:16px;color:var(--muted)}
+.how{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.how div{background:var(--wall);padding:24px;border-radius:14px}
+.how b{display:block;font-size:30px;font-weight:500;letter-spacing:-.02em;margin-bottom:6px}
+
+/* CUATRO CUERPOS: her idea, set large */
+.cuerpos .big{font-size:clamp(30px,3.6vw,50px);line-height:1.12;letter-spacing:-.025em;max-width:24ch}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:56px;font-size:20px}
+.chain span{padding:12px 20px;border:1px solid var(--line);border-radius:999px}
+.chain span.on{background:var(--ink);color:var(--wall);border-color:var(--ink)}
+.chain em{font-style:normal;color:var(--muted)}
+.four{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--line);padding-top:28px}
+.four h3{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.four h3:before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c)}
+.four p{color:var(--muted);font-size:16px}
+
+/* LA PARED DE DIPLOMAS */
+.frames{display:flex;flex-wrap:wrap;gap:18px 20px;align-items:flex-start}
+.fr{border:7px solid var(--wood);background:#fff;padding:12px 12px 10px;box-shadow:0 1px 0 #0002,0 6px 14px -8px #0004;font-size:13px;line-height:1.3;transition:transform .25s}
+.fr:hover{transform:translateY(-3px) rotate(-.6deg)}
+.fr b{display:block;font-weight:500;font-size:14px;margin-bottom:6px}
+.fr small{color:var(--muted);font-size:13px}
+.fr.w{width:200px}.fr.m{width:160px}.fr.s{width:134px}
+.fr.gold{background:#f3e3b8}.fr.blue{background:#dfeaf2}.fr.green{background:#e3efe3}
+.fr.t{margin-top:22px}.fr.tt{margin-top:-8px}
+
+/* LO QUE ME DICEN: their words, then three cases */
+.dicen{background:var(--ink);color:var(--wall)}
+.dicen .muted,.dicen .sub{color:#bdb3a7}
+.quotes{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+.q1{font-size:clamp(38px,4.8vw,68px);line-height:1.02;letter-spacing:-.03em}
+.q2{font-size:24px;line-height:1.35;color:#e6ddd0}
+.q2 + .q2{margin-top:20px}
+.cases{margin-top:80px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.case{border-top:1px solid #fbfaf733;padding-top:22px}
+.case .who{font-size:15px;color:#bdb3a7;margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.case .who:before{content:"";width:10px;height:10px;border-radius:2px;background:var(--c)}
+.case p{font-size:18px}
+.case .res{display:block;margin-top:12px;font-weight:500;color:#fff}
+.note{margin-top:40px;font-size:14px;color:#bdb3a7}
+
+/* PREGUNTAS */
+.faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.faq{border-top:1px solid var(--line)}
+.faq div{padding:22px 0;border-bottom:1px solid var(--line)}
+.faq h3{margin-bottom:6px}
+.faq p{color:var(--muted)}
+
+/* DÓNDE ESTOY */
+.donde{background:var(--wall-2)}
+.donde .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:stretch}
+.addr{font-size:clamp(36px,4.4vw,60px);line-height:1;letter-spacing:-.03em;font-weight:500;text-decoration:none;display:block}
+.addr:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.donde .info{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:36px 0 40px}
+.donde h3{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0;margin-bottom:6px}
+.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+.hours dt{font-weight:500}.hours dd{margin:0}
+.donde .pic{border-radius:14px;overflow:hidden;min-height:520px;position:relative}
+.donde .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+
+/* FOOTER */
+footer{padding:80px 0 40px}
+.foot{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:end}
+.foot .name{font-size:clamp(48px,9vw,128px);line-height:.9;letter-spacing:-.045em;font-weight:500}
+.foot .tiles i{width:26px;height:26px}
+.social{display:flex;gap:12px}
+.social a{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
+.social a:hover{background:var(--ink);color:var(--wall)}
+.social svg{width:20px;height:20px}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--muted)}
+
+/* phone bar */
+.bar{display:none}
+
+/* ---------- tablet ---------- */
+@media (max-width:1100px){
+  :root{--gut:40px}
+  .nav ul{display:none}
+  .hero{grid-template-columns:1fr;max-height:none}
+  .rail{display:none}
+  .words{padding:48px var(--gut) 40px}
+  .room{min-height:62vw;margin:0 var(--gut);border-radius:16px;overflow:hidden}
+  .walkin{left:16px;bottom:16px;width:150px}
+  .steps{grid-template-columns:repeat(3,1fr);row-gap:40px}
+  .four{grid-template-columns:repeat(2,1fr)}
+  .cases{grid-template-columns:1fr}
+  .masaje .intro,.groups,.faq-grid,.donde .grid,.quotes{grid-template-columns:1fr;gap:32px}
+}
+/* ---------- phone ---------- */
+@media (max-width:640px){
+  :root{--gut:20px}
+  body{font-size:16px;padding-bottom:84px}
+  section{padding:80px 0}
+  .head{margin-bottom:36px}
+  .nav .wrap{height:64px}
+  .nav .wa{display:none}
+  h1{font-size:44px}
+  .hello{font-size:19px}
+  .words .wa{align-self:stretch;justify-content:center}
+  .room{min-height:120vw}
+  .walkin{width:112px;border-width:4px;border-radius:14px}
+  .walkin button{font-size:12px;padding:5px 8px}
+  .what{font-size:21px}
+  .steps{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);row-gap:28px;padding-left:22px}
+  .steps li{padding:0}
+  .steps li:before{top:4px;left:-30px}
+  .how{grid-template-columns:1fr;gap:12px}
+  .four{grid-template-columns:1fr}
+  .fr.w,.fr.m,.fr.s{width:calc(50% - 10px)}
+  .fr.t,.fr.tt{margin-top:0}
+  .donde .info{grid-template-columns:1fr}
+  .donde .pic{min-height:110vw}
+  .foot{grid-template-columns:1fr;gap:24px}
+  .foot .tiles{flex-direction:row}
+  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px var(--gut) calc(12px + env(safe-area-inset-bottom));background:var(--wall);border-top:1px solid var(--line)}
+  .bar .wa{flex:1;justify-content:center}
+  .groups{margin-top:44px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="tiles tiles--sm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Marithe</a>
+    <nav aria-label="Principal">
+      <ul><li><a href="#masaje">El masaje</a></li><li><a href="#sesion">La sesión</a></li><li><a href="#formacion">Formación</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="#donde">Dónde estoy</a></li></ul>
+    </nav>
+    <a class="wa" href="https://wa.me/5492262467418?text=Hola%20Marithe%2C%20quiero%20pedir%20un%20turno"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.4z"/></svg>Pedir turno por WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="rail"><span class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="words">
+      <h1 id="h1">Masajes terapéuticos basados en medicina china</h1>
+      <p class="hello">Soy María Teresa Gopar, Marithe. Hace 20 años trabajo el cuerpo entero con medicina china: empiezo por el abdomen y termino en los pies.</p>
+      <a class="wa" style="align-self:flex-start" href="https://wa.me/5492262467418?text=Hola%20Marithe%2C%20quiero%20pedir%20un%20turno"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.4z"/></svg>Pedir turno por WhatsApp</a>
+      <div class="facts"><div><b>1 h 10 min</b>cada sesión</div><div><b>Av. 74</b>planta baja, sin escaleras</div><div><b>Lun a vie</b>de 10 a 20 h</div></div>
+    </div>
+    <div class="room">
+      <img src="fotos/marithe.jpg" alt="María Teresa Gopar, Marithe, sonriendo en su gabinete con delantal amarillo" fetchpriority="high">
+      <div class="walkin">
+        <video id="walkin" src="fotos/hero.mp4" muted loop playsinline preload="metadata" aria-label="Video: recorrido por el gabinete desde la puerta"></video>
+        <button type="button" data-play aria-controls="walkin" aria-label="Mirá el gabinete">
+          <span data-ico aria-hidden="true">▶</span><span data-txt>Mirá el gabinete</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+<!-- EL MASAJE -->
+  <section class="masaje" id="masaje" aria-labelledby="masaje-h">
+    <div class="wrap">
+      <div class="head"><h2 id="masaje-h">Qué combino en cada sesión</h2></div>
+
+      <div class="intro">
+        <p class="what">Un masaje terapéutico que combina técnicas orientales para aliviar tensiones, mejorar la circulación y recuperar el bienestar físico y energético.</p>
+        <p class="what muted">Trabajo siempre el cuerpo completo, boca arriba y boca abajo. Cada masaje es distinto, porque depende de lo que traés ese día.</p>
+      </div>
+
+      <div class="groups">
+        <div class="group" style="--c:var(--c2)">
+          <h3>Lectura y energía</h3>
+          <ul>
+            <li><b>Diagnóstico en el abdomen</b><span>Leo los cinco elementos y sus meridianos.</span></li>
+            <li><b>Auriculoterapia y péndulo</b><span>Puntos de la oreja y lectura energética.</span></li>
+            <li><b>Reiki</b><span>Equilibrio energético con imposición de manos.</span></li>
+          </ul>
+        </div>
+
+        <div class="group" style="--c:var(--c4)">
+          <h3>Manos y meridianos</h3>
+          <ul>
+            <li><b>Zonas reflejas y puntos</b><span>Con las manos, estimulando o sedando.</span></li>
+            <li><b>Toc zen</b><span>Golpeteo rítmico sobre los meridianos.</span></li>
+          </ul>
+        </div>
+
+        <div class="group" style="--c:var(--c6)">
+          <h3>Herramientas y calor</h3>
+          <ul>
+            <li><b>Guasha</b><span>Raspado suave para soltar tensión.</span></li>
+            <li><b>Ventosas</b><span>Para mover lo que está estancado.</span></li>
+            <li><b>Moxa</b><span>Calor sobre puntos específicos.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LA SESIÓN -->
+  <section class="sesion" id="sesion" aria-labelledby="sesion-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="sesion-h">La sesión, paso a paso</h2>
+        <p class="sub">Para mí empieza cuando llegás, porque leo cómo se mueve tu cuerpo. Para vos, cuando me contás qué te pasa.</p>
+      </div>
+      <ol class="steps">
+        <li style="--c:var(--c7)"><span class="n">01</span><h3>Me contás qué te pasa</h3><p>Sentada, sin apuro, antes de la camilla.</p></li>
+        <li style="--c:var(--c6)"><span class="n">02</span><h3>Abdomen</h3><p>Boca arriba: diagnóstico y armonía de los cinco elementos.</p></li>
+        <li style="--c:var(--c5)"><span class="n">03</span><h3>Pies y brazos</h3><p>Zonas reflejas y meridianos.</p></li>
+        <li style="--c:var(--c4)"><span class="n">04</span><h3>Cabeza, cara, cuello y hombros</h3><p>Donde se junta la tensión del día.</p></li>
+        <li style="--c:var(--c3)"><span class="n">05</span><h3>Espalda, nuca y piernas</h3><p>Boca abajo, con ventosas, guasha o moxa si hacen falta.</p></li>
+        <li style="--c:var(--c2)"><span class="n">06</span><h3>Tu diagnóstico energético</h3><p>Al terminar te cuento qué encontré.</p></li>
+      </ol>
+      <div class="how">
+        <div><b>1 h 10 min</b><span class="muted">dura cada sesión, siempre de cuerpo completo.</span></div>
+        <div><b>3 + 2 + 1</b><span class="muted">Para una contractura: tres sesiones seguidas, dos espaciadas y una por mes.</span></div>
+        <div><b>4 por día</b><span class="muted">Atiendo pocas personas, para darle a cada una su tiempo.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUATRO CUERPOS -->
+  <section class="cuerpos" id="cuerpos" aria-labelledby="cuerpos-h">
+    <div class="wrap">
+      <h2 id="cuerpos-h" class="big">No trabajo solo sobre el cuerpo físico. Atiendo cuatro cuerpos.</h2>
+      <div class="chain" aria-label="Cómo llega una contractura al cuerpo">
+        <span>Un pensamiento</span><em>lleva a</em><span>una emoción</span><em>lleva a</em><span>una acción</span><em>y baja al</em><span class="on">cuerpo</span>
+      </div>
+      <div class="four">
+        <div style="--c:var(--c2)"><h3>Mental</h3><p>Lo que pensás y creés sobre lo que te pasa.</p></div>
+        <div style="--c:var(--c6)"><h3>Emocional</h3><p>Lo que esos pensamientos te hacen sentir.</p></div>
+        <div style="--c:var(--c7)"><h3>Físico</h3><p>Músculos, fascia y la contractura que trajiste.</p></div>
+        <div style="--c:var(--c3)"><h3>Energético</h3><p>Meridianos y los cinco elementos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LA PARED DE DIPLOMAS -->
+  <section class="formacion" id="formacion" aria-labelledby="formacion-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="formacion-h">Esta es mi pared. 29 formaciones desde 2006.</h2>
+        <p class="sub">Cuelga en el gabinete. Medicina china, técnicas orientales, yoga, reiki y PNL: todo lo que uso en una sesión lo estudié acá.</p>
+      </div>
+      <div class="frames">
+        <div class="fr w gold"><b>Masaje terapéutico basado en medicina china</b><small>Profesorado, nivel 1 · 2006</small></div>
+        <div class="fr m t"><b>Medicina china, nivel 2</b><small>Profesorado · 2007</small></div>
+        <div class="fr m blue tt"><b>Medicina china, nivel 3</b><small>Profesorado · 2008</small></div>
+        <div class="fr s t"><b>Yoga Vital</b><small>Instructorado · 2007</small></div>
+        <div class="fr s green"><b>Reiki Usui, maestría</b><small>2007 – 2009</small></div>
+        <div class="fr m t"><b>Yoga para embarazadas</b><small>Especialidad · 2008</small></div>
+        <div class="fr s"><b>Barro y arcilla</b><small>Taller · 2009</small></div>
+        <div class="fr m blue t"><b>Numerología yóguica 1 a 3</b><small>2009 – 2020</small></div>
+        <div class="fr s tt"><b>Uccara yoga Vayuja</b><small>2010</small></div>
+        <div class="fr w t"><b>Cimática antigua con un toba</b><small>Niveles 1 y 2 · 2011 – 2012</small></div>
+        <div class="fr s"><b>Tai chi</b><small>Seminario · 2012</small></div>
+        <div class="fr m gold t"><b>Yoga para mayores</b><small>Especialidad · 2013</small></div>
+        <div class="fr s"><b>Mandalas terapéuticos</b><small>Taller · 2013</small></div>
+        <div class="fr s t"><b>Oki-do</b><small>Seminario · 2014</small></div>
+        <div class="fr m green"><b>Guasha</b><small>Especialización · 2016</small></div>
+        <div class="fr m t"><b>Toc zen</b><small>Especialización · 2017</small></div>
+        <div class="fr s blue tt"><b>Pindas</b><small>Armado y uso · 2018</small></div>
+        <div class="fr m t"><b>Ventosas</b><small>Especialización · 2018</small></div>
+        <div class="fr s"><b>Numerología evolutiva</b><small>2021</small></div>
+        <div class="fr s t"><b>Runas vikingas</b><small>2022</small></div>
+        <div class="fr s gold"><b>Astrología</b><small>2022</small></div>
+        <div class="fr s t"><b>Alquimia</b><small>2023</small></div>
+        <div class="fr m"><b>Practitioner en PNL</b><small>2025</small></div>
+        <div class="fr w green t"><b>Master en PNL</b><small>2026</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LO QUE ME DICEN -->
+  <section class="dicen" id="casos" aria-labelledby="casos-h">
+    <div class="wrap">
+      <h2 id="casos-h" class="muted" style="font-size:19px;letter-spacing:0;margin-bottom:28px">Lo que me dicen al levantarse de la camilla</h2>
+      <div class="quotes">
+        <p class="q1">“Qué placer, por Dios. ¿Me puedo quedar un poco más?”</p>
+        <div><p class="q2">“Gracias, no puedo creer lo bien que me siento.”</p><p class="q2">“Qué bien me hizo todo lo que hiciste y lo que me dijiste.”</p></div>
+      </div>
+      <div class="cases">
+        <div class="case" style="--c:var(--c5)"><p class="who">Enfermera, 60 años</p><p>Hashimoto, hígado graso, colesterol y triglicéridos altos que los médicos no lograban bajar.<span class="res">En 4 sesiones, junto con su medicación, se normalizaron.</span></p></div>
+        <div class="case" style="--c:var(--c6)"><p class="who">Contador jubilado, 80 años</p><p>Pinzamiento y artrosis en L4 y L5. Había recorrido todos los médicos.<span class="res">Con el trabajo en el cuadrado lumbar dejó los calmantes.</span></p></div>
+        <div class="case" style="--c:var(--c4)"><p class="who">Estudiante, 11 años</p><p>Muchos miedos, problemas para dormir y para relacionarse.<span class="res">En 6 sesiones, con juegos de cartas y anclajes de PNL, hoy hace una vida normal.</span></p></div>
+      </div>
+      <p class="note">Casos contados sin nombres. El masaje acompaña el tratamiento médico, no lo reemplaza.</p>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section id="preguntas" aria-labelledby="preguntas-h">
+    <div class="wrap faq-grid">
+      <div>
+        <h2 id="preguntas-h">Antes del primer turno</h2>
+        <p class="sub">Si te queda otra duda, <a class="link" href="https://wa.me/5492262467418">escribime</a> y lo hablamos.</p>
+      </div>
+      <div class="faq">
+        <div><h3>¿Cuántas sesiones voy a necesitar?</h3><p>Depende de lo que traigas. Para una contractura suelen ser tres seguidas, dos más espaciadas y después una por mes de mantenimiento.</p></div>
+        <div><h3>¿Cuándo me mandás al médico?</h3><p>Cuando hacen falta estudios, como una radiografía, una resonancia o una biopsia. Si necesitás magneto o fisioterapia, te derivo a un kinesiólogo.</p></div>
+        <div><h3>¿Qué pasa si no puedo ir?</h3><p>Avisame con 24 horas de anticipación. Si cancelás después, o no venís sin avisar, se cobra la sesión completa.</p></div>
+        <div><h3>¿Cómo se paga?</h3><p>Con transferencia o en efectivo. No pido seña.</p></div>
+        <div><h3>¿Hacés vouchers de regalo?</h3><p>Sí, una sesión completa para regalar. Pedímelo por WhatsApp.</p></div>
+        <div><h3>¿Atendés a domicilio?</h3><p>No, solo en el gabinete. Está en planta baja, sin escaleras.</p></div>
+      </div>
+    </div>
+  </section>
+
+<!-- DÓNDE ESTOY -->
+  <section class="donde" id="donde" aria-labelledby="donde-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="donde-h" style="font-size:19px;letter-spacing:0;color:var(--muted);margin-bottom:20px">Dónde estoy</h2>
+
+        <a class="addr" href="https://maps.app.goo.gl/RanTN8A2J4s2CpsSA" target="_blank" rel="noopener noreferrer">Av. 74 N° 2842,<br>Necochea</a>
+        <p style="margin-top:14px"><a class="link" href="https://maps.app.goo.gl/RanTN8A2J4s2CpsSA" target="_blank" rel="noopener noreferrer">Ver en Google Maps ↗</a></p>
+
+        <div class="info">
+          <div><h3>Horarios</h3><dl class="hours"><dt>Lun a vie</dt><dd>10 a 20 h</dd><dt>Sábados</dt><dd>algunos, de mañana</dd></dl></div>
+          <div><h3>Acceso</h3><p>Sobre la avenida, todo en planta baja y sin escaleras.</p></div>
+          <div><h3>Pago</h3><p>Transferencia o efectivo.</p></div>
+          <div><h3>Turnos</h3><p>Solo por WhatsApp, al <a class="link" href="https://wa.me/5492262467418">2262 46-7418</a>.</p></div>
+        </div>
+        <a class="wa" href="https://wa.me/5492262467418?text=Hola%20Marithe%2C%20quiero%20pedir%20un%20turno">...Pedir turno por WhatsApp</a>
+      </div>
+      <div class="pic"><img src="fotos/gabinete.jpg" alt="La camilla del gabinete con sábana naranja y, en la pared, la columna de mosaicos de colores" loading="lazy"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <p class="name">Marithe</p>
+      <div class="social">
+        <a href="https://www.instagram.com/goparmariateresa/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.tiktok.com/@mariateresagopar3" aria-label="TikTok"><svg viewBox="1.084 -0.481 21.823 25.033" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 María Teresa Gopar · Masajes terapéuticos en Necochea</span><span>Av. 74 N° 2842 · Lun a vie de 10 a 20 h</span></div>
+  </div>
+</footer>
+
+<div class="bar"><a class="wa" href="https://wa.me/5492262467418?text=Hola%20Marithe%2C%20quiero%20pedir%20un%20turno">Pedir turno por WhatsApp</a></div>
+
+<script>
+  const v = document.getElementById('walkin'), b = document.querySelector('[data-play]');
+  const ico = b.querySelector('[data-ico]'), txt = b.querySelector('[data-txt]');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const label = () => {
+    ico.textContent = v.paused ? '▶' : '❚❚';
+    txt.textContent = v.paused ? 'Mirá el gabinete' : 'Pausar';
+    b.setAttribute('aria-label', v.paused ? 'Mirá el gabinete' : 'Pausar video');
+  };
+  const toggle = () => v.paused ? v.play() : v.pause();
+
+  if (!still) v.play().then(label).catch(label);
+  b.addEventListener('click', toggle);
+  v.addEventListener('click', toggle);
+  v.addEventListener('play', label);
+  v.addEventListener('pause', label);
+</script>
+</body>
+</html>
